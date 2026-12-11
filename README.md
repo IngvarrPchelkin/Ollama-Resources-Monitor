@@ -87,4 +87,4 @@ LibreHardwareMonitor (LHM) нужен для температур, частот 
 
 ## Авторы
 
-Проект создан beZZard-the-human при участии DeepSeek, Claude и Qwen.
+Проект создан DeepSeek, Claude и Qwen при участии beZZard-the-human, то есть меня. 
